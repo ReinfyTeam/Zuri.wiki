@@ -1,0 +1,13 @@
+### Well known issues and FAQ's
+- Do you support pmmp forks? ☢
+    - No, since Zuri is natively work only in Pocketmine-MP.
+- How i can change the max violations? ⚠
+    - You can use `/zuri ui` to change any module max violations, or manually change them in the config.
+- I have a plugin that manipulates any kind of breaking, i have been flagged by the anticheat, what should i do to prevent them? 🤷‍
+    - You need to view the plugin developers wiki in order to bypass the tool or any kind of item that manipulates block breaking.
+- Does Zuri supports 5.0.0? 🤔
+    - Yes! Its supports 5.0.0-latest version!
+- How i can update the plugin? I am running older version... 😓
+    - You can download latest releases on github or poggit. If you consider using build devs, just download phar in the poggit ci, but it may still occur issues.
+- Im getting false-kicked, what should i do? 😰
+    - Report us in github if you see any false-kick. Make sure that your issue has attachment in order to confirm the bug and to reproduce the problem.
