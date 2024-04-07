@@ -101,8 +101,12 @@ $api->setBlocksBrokeASec(< it must is number >);
 ### Getting config from Zuri
 To get ConfigManager instance, just use:
 ```php
-$config = API:getConfig();
+$config = API::getConfig();
 // example:
 $message = $config->getData($config::PREFIX . " Hello world!"); 
 $player->sendMessage($message);
+```
+To get discord webhook config, just use:
+```php
+$config = API::getDiscordWebhookConfig();
 ```
