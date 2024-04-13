@@ -11,3 +11,9 @@
     - You can download latest releases on github or poggit. If you consider using build devs, just download phar in the poggit ci, but it may still occur issues.
 - Im getting false-kicked, what should i do? 😰
     - Report us in github if you see any false-kick. Make sure that your issue has attachment in order to confirm the bug and to reproduce the problem.
+- `TypeError: "ReinfyTeam\Zuri\checks\Check::enable(): Return value must be of type bool, null returned"` bug.
+    - Please update your configuration. I am sure, this is updated. `v1.1.3x` had many crash of this bug. Considering using latest build as always because this is fast-development plugin. Any subject or bugs may occur sometimes.
+- I am getting errors.. What should i do?
+   - Report immediately to github. Since this is fast-development plugin, any subject of bugs may fixed in several commits. To take note that some releases has bugs that i've not seen before. So, please report immediately, so i can change or fix the problems with plugin.
+- I want to use it for my practice server? Is Zuri will be accurate of this?
+   - I am not sure that Zuri will guarantee your server to be enhanced and accurate. Considering using [ZuriLite](https://github.com/ReinfyTeam/ZuriLite) for best solutions for combat-relative servers. 
