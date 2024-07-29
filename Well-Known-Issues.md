@@ -16,6 +16,6 @@
 - I am getting errors.. What should i do?
    - Report immediately to github. Since this is fast-development plugin, any subject of bugs may fixed in several commits. To take note that some releases has bugs that i've not seen before. So, please report immediately, so i can change or fix the problems with plugin.
 - I want to use it for my practice server? Is Zuri will be accurate of this?
-   - I am not sure that Zuri will guarantee your server to be enhanced and accurate. Considering using [ZuriLite](https://github.com/ReinfyTeam/ZuriLite) for best solutions for combat-relative server or disable some checks that are in-accurate in the configuration.
+   - I am not sure that Zuri will guarantee your server to be enhanced and accurate. You can disable some checks that are false-flagging players or you can adjust some constants if you worried about them.
 - I have a WaterdogPE proxy, and when i joined with enabled network ip limit, the proxy ip is used in login? What should i do to fix this in able to join players?
    - These occurs when the WaterdogPE does not pass the login-extras to your server which grabs the player public address. You can use these plugins: [WaterdogPE-IP-XUID-Fixer by supercrafter333](https://github.com/supercrafter333/WaterdogPE-IP-XUID-Fixer) or [WaterdogPE-LoginExtras-Fix by xxAROX](https://github.com/xxAROX/WaterdogPE-LoginExtras-Fix) or any plugin that modifies and fixes the LoginExtras in WaterdogPE.
