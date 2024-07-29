@@ -11,19 +11,7 @@ use ReinfyTeam\Zuri\API;
 After `API` is imported, you can use the following functions that are available to plugin:
 
 ## List of all methods
-These are the list of public functions of the PluginAPI code:
-- `API::getVersion() : string`
-- `API::getPlayer(string|Player $player) : ?PlayerAPI`
-- `API::getModule(string $name, string $subType) : ?Check`
-- `API::getAllModules() : array`
-- `API::getConfig() : ConfigManager`
-- `API::allModulesInfo() : ?array`
-- `API::getModuleInfo(string $name, string $subType) : ?string`
-- `API::getSubTypeByModule(string $name) : ?string`
-- `API::getMaxViolationByModule(string $name) : ?string`
-- `API::getPunishmentByModule(string $name) : ?array`
-- `API::getPunishmentByModule(string $name) : ?array`
-- `API::getPluginInstance() : ?APIProvider`
+You may see them on [API.php](https://github.com/ReinfyTeam/Zuri/blob/main/src/API.php)
 
 ## List of events are that used in PluginAPI
 To create your own event listener, here's some example on how to do it:
