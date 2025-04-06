@@ -6,6 +6,6 @@
 **Zuri** attempts to enforce _"vanilla Minecraft"_ mechanics, as well as preventing players from abusing weaknesses in Minecraft or its protocol, making your server more safe. Organized in different sections, various checks are performed to test players doing, covering a wide range including flying and speeding, fighting hacks, fast block breaking and nukers, inventory hacks, chat spam and other types of malicious behaviour.
 
 ### Table of Contents
-- [Well known issues and FAQ's](https://github.com/ReinfyTeam/Zuri-Rewrite/wiki/Well-Known-Issues)
-- [PluginAPI for Plugin Developers](https://github.com/ReinfyTeam/Zuri-Rewrite/wiki/PluginAPI)
-- [PlayerAPI data for plugin developers](https://github.com/ReinfyTeam/Zuri-Rewrite/wiki/PlayerAPI)
+- [Known Issues & FAQs](https://github.com/ReinfyTeam/Zuri-Rewrite/wiki/Well-Known-Issues)
+- [PluginAPI for Developers](https://github.com/ReinfyTeam/Zuri-Rewrite/wiki/PluginAPI)
+- [PlayerAPI Data for Developers](https://github.com/ReinfyTeam/Zuri-Rewrite/wiki/PlayerAPI)
