@@ -1,6 +1,6 @@
 ## PluginAPI for Plugin Developers
 
-PluginAPI is important if you make a plugin which has any affects to the gameplay including block breaking, exploits, or any kind of features that flags to the Zuri.
+PluginAPI is essential if you're creating a plugin that affects gameplay in any way, whether it's block breaking, exploits, or any features that might trigger flags in Zuri.
 
 ## Getting started with PluginAPI to your plugin
 You need to import these following class:
@@ -8,13 +8,13 @@ You need to import these following class:
 use ReinfyTeam\Zuri\API;
 ```
 
-After `API` is imported, you can use the following functions that are available to plugin:
+Once the `API` is imported, you can use the following functions available to your plugin:
 
 ## List of all methods
 You may see them on [API.php](https://github.com/ReinfyTeam/Zuri/blob/main/src/API.php)
 
 ## List of events are that used in PluginAPI
-To create your own event listener, here's some example on how to do it:
+To create your own event listener, here’s an example of how to do it:
 
 1. `CheckFailedEvent`**:** When player failed a module..
     Here's breif example:
