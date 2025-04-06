@@ -1,21 +1,34 @@
-### Well known issues and FAQ's
-- Do you support pmmp forks? ☢
-    - No, since Zuri is natively work only in Pocketmine-MP.
-- How i can change the max violations? ⚠
-    - You can use `/zuri ui` to change any module max violations, or manually change them in the config.
-- I have a plugin that manipulates any kind of breaking, i have been flagged by the anticheat, what should i do to prevent them? 🤷‍
-    - You need to view the plugin developers wiki in order to bypass the tool or any kind of item that manipulates block breaking.
-- Does Zuri supports 5.0.0? 🤔
-    - Yes! Its supports 5.0.0-latest version!
-- How i can update the plugin? I am running older version... 😓
-    - You can download latest releases on github or poggit. If you consider using build devs, just download phar in the poggit ci, but it may still occur issues.
-- Im getting false-kicked, what should i do? 😰
-    - Report us in github if you see any false-kick. Make sure that your issue has attachment in order to confirm the bug and to reproduce the problem.
-- `TypeError: "ReinfyTeam\Zuri\checks\Check::enable(): Return value must be of type bool, null returned"` bug.
-    - Please update your configuration. I am sure, this is updated. `v1.1.3x` had many crash of this bug. Considering using latest build as always because this is fast-development plugin. Any subject or bugs may occur sometimes.
-- I am getting errors.. What should i do?
-   - Report immediately to github. Since this is fast-development plugin, any subject of bugs may fixed in several commits. To take note that some releases has bugs that i've not seen before. So, please report immediately, so i can change or fix the problems with plugin.
-- I want to use it for my practice server? Is Zuri will be accurate of this?
-   - I am not sure that Zuri will guarantee your server to be enhanced and accurate. You can disable some checks that are false-flagging players or you can adjust some constants if you worried about them.
-- I have a WaterdogPE proxy, and when i joined with enabled network ip limit, the proxy ip is used in login? What should i do to fix this in able to join players?
-   - These occurs when the WaterdogPE does not pass the login-extras to your server which grabs the player public address. You can use these plugins: [WaterdogPE-IP-XUID-Fixer by supercrafter333](https://github.com/supercrafter333/WaterdogPE-IP-XUID-Fixer) or [WaterdogPE-LoginExtras-Fix by xxAROX](https://github.com/xxAROX/WaterdogPE-LoginExtras-Fix) or any plugin that modifies and fixes the LoginExtras in WaterdogPE.
+### Frequently Asked Questions & Known Issues
+
+- **Do you support PMMP forks?** ☢  
+    - No, Zuri is designed to work exclusively with PocketMine-MP.
+
+- **How can I change the max violations?** ⚠  
+    - You can adjust the max violations for any module using the `/zuri ui` command, or you can manually modify them in the config file.
+
+- **I have a plugin that modifies block breaking, and I've been flagged by the anti-cheat. What should I do?** 🤷‍  
+    - Check the plugin developer’s documentation for instructions on how to bypass the anti-cheat for any actions related to block breaking.
+
+- **Does Zuri support version 5.0.0?** 🤔  
+    - Yes, Zuri supports the 5.0.0-latest version!
+
+- **How can I update the plugin if I'm using an older version?** 😓  
+    - You can download the latest release from GitHub or Poggit. If you want to use a development build, you can download the PHAR file from Poggit CI, but be aware that some issues may still occur.
+
+- **I'm getting false kicks. What should I do?** 😰  
+    - If you're experiencing false kicks, please report the issue on GitHub. Be sure to include relevant attachments so we can confirm and reproduce the bug.
+
+- **`TypeError: "ReinfyTeam\Zuri\checks\Check::enable(): Return value must be of type bool, null returned"` bug.**  
+    - This issue is related to an outdated configuration. Please update your config file. This bug was prevalent in `v1.1.3x` and has been resolved in later builds. Always use the latest build for optimal performance, as this is a fast-developing plugin.
+
+- **I'm getting errors. What should I do?**  
+    - If you're encountering errors, please report them immediately on GitHub. As this is a fast-development plugin, many issues are fixed quickly across multiple commits. Keep in mind that some releases may have unforeseen bugs, so reporting them helps us resolve issues promptly.
+
+- **Can I use Zuri for my practice server? Will it be accurate for this purpose?**  
+    - Zuri may not guarantee perfect accuracy for your server. However, you can disable specific checks that are false-flagging players or adjust constants if you're concerned about false positives.
+
+- **I use WaterdogPE proxy, and when I join with the network IP limit enabled, the proxy IP is used during login. How can I fix this so players can join?**  
+    - This issue occurs when WaterdogPE doesn't pass the login extras to your server, which prevents it from capturing the player's public IP address. You can use one of these plugins to resolve the issue:  
+      - [WaterdogPE-IP-XUID-Fixer by supercrafter333](https://github.com/supercrafter333/WaterdogPE-IP-XUID-Fixer)
+      - [WaterdogPE-LoginExtras-Fix by xxAROX](https://github.com/xxAROX/WaterdogPE-LoginExtras-Fix)
+      - Alternatively, you can use any plugin that modifies and fixes the LoginExtras in WaterdogPE.
