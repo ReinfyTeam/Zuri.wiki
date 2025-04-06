@@ -1,6 +1,6 @@
 ## PlayerAPI
 
-PlayerAPI is the data beyond the player. It is data gathered to collect player information to enhance checks, and more...
+PlayerAPI is all about collecting data that goes beyond just what the player is doing in-game. It gathers information to improve checks and help make the overall experience smoother and more accurate.
 
 ## Getting started with PlayerAPI
 To call this instance you have two options:
