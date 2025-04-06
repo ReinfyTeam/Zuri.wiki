@@ -25,7 +25,7 @@ To create your own event listener, here’s an example of how to do it:
 		$playerAPI = $event->getPlayer();
 		$api = $event->getAPI();
 		
-		$player->getPlayer()->sendMessage($event->getSupplier() . " " . "(" . $event->getSubType() . ") has been canceled due to test.");
+		$playerAPI->getPlayer()->sendMessage($event->getSupplier() . " " . "(" . $event->getSubType() . ") has been canceled due to test.");
 		$event->cancel(); // cancel the failure...
 	} 
 
